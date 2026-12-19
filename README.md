@@ -161,7 +161,7 @@ Technology is only one part of who I am.
 I believe creativity is not separate from engineering — it is an essential part of problem-solving.
 
 ---
-
+//
 ## ✦ GitHub Analytics
 
 <div align="center">
@@ -174,11 +174,6 @@ I believe creativity is not separate from engineering — it is an essential par
 
 </div>
 
-### Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=amrita-kumari28&bg_color=0d1117&color=b794f4&line=9f7aea&point=ffffff&area=true&hide_border=true)](https://github.com/amrita-kumari28)
-
----
 
 ## ✦ Let's Connect
 
